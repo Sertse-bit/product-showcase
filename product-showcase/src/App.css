@@ -1,0 +1,23 @@
+.card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  width: 200px;
+}
+
+.out {
+  opacity: 0.5;
+}
+
+.badge {
+  color: red;
+  font-weight: bold;
+}
+
+.featured {
+  color: green;
+  font-weight: bold;
+}
+
+.premium {
+  color: purple;
+}
